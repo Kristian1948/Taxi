@@ -1,1 +1,13 @@
-Taxi Profit v22 — Career League expanded salary benchmarks and Vice City iOS icon. Replace the contents of this folder in the GitHub Pages root. Existing localStorage keys are preserved. Salary values are comparative estimates, not 200 independently verified official salaries.
+Taxi Profit v23 — Calendar Mobile Payments
+
+Обновления:
+- Календарът е преработен в mobile-first карти.
+- Основният бутон за плащане е зелен и пише „Плати“.
+- Въвеждането на платената сума е inline, с отделно потвърждение.
+- Допуска се реално платена сума над очакваната.
+- Показват се очаквана сума, платена сума, оставаща сума и разлика.
+- Спестеното е зелено; надвишението е червено.
+- Съхранени са съществуващите localStorage ключове и записи.
+
+Качи съдържанието на тази папка в основната директория на GitHub Pages.
+Не изтривай Safari Website Data.
